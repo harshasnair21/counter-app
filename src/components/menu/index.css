@@ -1,0 +1,11 @@
+.menu-container a {
+  color: #000 !important;
+  text-decoration: none !important;
+}
+.menu-container a:hover {
+  color: #bb5454 !important;
+}
+.navbar-toggler-icon {
+  background-color: #fff !important;
+  padding: 10px;
+}
